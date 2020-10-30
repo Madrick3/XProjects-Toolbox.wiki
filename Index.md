@@ -8,6 +8,8 @@ The purpose of this wiki is to provide new Xproject teams with a foundation to s
 4. Thoracic Spine Rotation (2019)
 5. MLB MOI Software (2019)
 
+You and your teammates will each take turns being project manager throughout XProjects. Naturally, you or one of your teammates may take a more primary role by the end of the experience, but each of you is responsible for the total product you develop for your client.
+
 # What you should get from this
 You want to cut down your ramp up time as much as possible. These types of projects can be very complex due to the sheer nature of moving parts within your system. 
 
@@ -28,6 +30,7 @@ Consider building a smart device like a smart toaster that connects to an iOS ap
 As you can imagine, your project will likely be more complicated than a smart-toaster, and you'll have your own set of unique roadblocks through production. The **Getting Started** page should be an excellent jumping off point for your project.
 
 # Useful Tools
+You should consider using some of the following tools, you likely will need at least Github but I can't describe how valuable having a prototype UI design, or prototype system design is to your workflow.
 ## Digital Whiteboarding
 * Miro: Excellent service to organize and modularize your designs
 ## UI Design
