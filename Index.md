@@ -41,3 +41,4 @@ You should consider using some of the following tools, you likely will need at l
 * Github: Use this to store your codebase, you can also use this for project management using the 'Projects' tab
 * JIRA: Common industry tool to manage project ticketing
 * TeamGantt: Scheduling service to manage project milestones, can be organized for weekly milestones
+* Slack: Team messaging application like Discord or GroupMe with channels
