@@ -6,6 +6,7 @@ On this page, you will find various resources to assist in scheduling work, stor
 ## Miro Project Template  
 
 ## Storyboarding & Hardware Diagraming  
+The software storyboarding (outlining screen flow for the software) and hardware diagraming (outlining hardware setup & needs) is best done on a whiteboard (like in a class room) or a whiteboarding website (like [Miro](miro.com)). Try to layout simple boxes detailing the flow of hardware or screens - do not get too detailed yet as you want to have much flexibility in case of the need to redirect parts of the project. These steps can be beneficial to do even two or three times a few days apart from each other.
 
 ## Initial Purchasing List  
 
